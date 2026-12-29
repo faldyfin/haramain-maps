@@ -2,7 +2,7 @@
 
 Gate numbers at Masjid al-Haram in Makkah (1–179) and Masjid an-Nabawi in Madinah (301–370), with the toilets, ATMs and restaurants around them. English and Indonesian.
 
-Open it: https://faldyfin.github.io/peta-gate-haramain/
+Open it: https://faldyfin.github.io/haramain-maps/
 
 - Tap **Me** and allow location to see your live position and what is nearest. Your position stays on your phone.
 - Search a gate number, a restaurant or a food.
